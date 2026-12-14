@@ -27,7 +27,7 @@
 
 ## Як запустити
 
-### Варіант 1. Google Colab (рекомендовано)
+### Варіант 1. Google Colab
 
 1. Натисніть кнопку **Open In Colab** вище.
 2. За бажання ввімкніть GPU: *Runtime → Change runtime type → T4 GPU* (на CPU теж працює, але повільніше).
