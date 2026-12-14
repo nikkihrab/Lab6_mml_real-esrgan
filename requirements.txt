@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+opencv-python-headless
+scikit-image
+scipy
+pandas
+matplotlib
+addict
+pyyaml
+tqdm
