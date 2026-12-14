@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+opencv-python-headless
+scikit-image
+scipy
+pandas
+matplotlib
+addict
+pyyaml
+tqdm
+lmdb
+setuptools
+# Необов'язково: truststore (лише якщо антивірус підміняє SSL-сертифікати, наприклад на Windows)
+# Для локального запуску ноутбука додатково: pip install notebook

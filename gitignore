@@ -1,0 +1,9 @@
+# репозиторії та ваги, які завантажує ноутбук
+Real-ESRGAN/
+BasicSR/
+*.pth
+*.zip
+
+# службові файли
+__pycache__/
+.ipynb_checkpoints/
